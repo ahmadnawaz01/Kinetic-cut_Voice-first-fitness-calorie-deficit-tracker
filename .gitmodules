@@ -1,0 +1,6 @@
+[submodule "Kinetic-cut-Frontend"]
+	path = Kinetic-cut-Frontend
+	url = https://github.com/ahmadnawaz01/Kinetic-cut-Frontend
+[submodule "kinetic-cut-backend-fastapi"]
+	path = kinetic-cut-backend-fastapi
+	url = https://github.com/ahmadnawaz01/kinetic-cut-backend-fastapi
